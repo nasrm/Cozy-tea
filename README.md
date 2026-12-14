@@ -20,13 +20,13 @@
 
 ## 🍵 About
 
-**Tea Cozy** is a one-page website for a (fictional) neighbourhood tea shop. It is a layout practice project: a fixed-width page built with CSS Flexbox, background-image banners and an image gallery, all in plain HTML and CSS.
+**Tea Cozy** is a one-page website for a (fictional) neighbourhood tea shop. It is a layout practice project built with plain HTML and CSS: a fixed navigation bar, background-image banners and a wrapping Flexbox gallery.
 
 ## ✨ Features
 
 | | Section | What you'll find |
 |:-:|---|---|
-| 🧭 | **Navigation bar** | Logo plus in-page links to Mission, Featured Tea and Locations |
+| 🧭 | **Fixed navigation bar** | Logo plus in-page links to Mission, Featured Tea and Locations |
 | 🌿 | **Our Mission** | A full-width photo banner with the shop's promise |
 | 🫖 | **Tea of the Month** | A Flexbox gallery of five featured teas and treats |
 | 📍 | **Locations** | Three shop addresses laid over a background photo |
